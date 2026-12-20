@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Turbo Racing</title>
+<meta name="claude:search" content="Turbo Racing is an arcade racing game for the browser. Pick a car, race AI rivals on five tracks in quick race, time attack, drift, elimination and championship modes, then upgrade and paint your car. Neon retro pseudo-3D look in the style of OutRun, playable with keyboard or touch buttons.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="styles/main.css"></head><body>
+<canvas id="c"></canvas>
+<div id="hud"><div id="tl"></div><div id="tm"></div><canvas id="mm" width="120" height="90"></canvas><div id="ds"></div><div id="msg"></div><div id="sp"></div><div id="nbw"><div id="nb"></div></div>
+<button class="b" id="pb" onclick="pauseT()">II</button>
+<div id="tc" style="height:0"><div class="t" data-k="l" style="left:10px;bottom:20px">◀</div><div class="t" data-k="r" style="left:calc(10px + clamp(56px,15vw,84px) + 10px);bottom:20px">▶</div>
+<div class="t" data-k="u" style="right:10px;bottom:20px;background:#0f82">GAS</div><div class="t" data-k="d" style="right:calc(10px + clamp(56px,15vw,84px) + 10px);bottom:20px">BRK</div>
+<div class="t" data-k="n" style="right:10px;bottom:calc(30px + clamp(56px,15vw,84px));background:#08f6">NOS</div><div class="t" data-k="h" style="right:calc(10px + clamp(56px,15vw,84px) + 10px);bottom:calc(30px + clamp(56px,15vw,84px))">DRIFT</div></div></div>
+<div id="ui"></div>
+<script src="src/main.js"></script></body></html>
